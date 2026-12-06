@@ -1,0 +1,8 @@
+{
+  "name": "adreward",
+  "main": "worker.js",
+  "compatibility_date": "2025-01-01",
+  "kv_namespaces": [
+    { "binding": "KV", "id": "52cb99f68d2a44ceb95dd312c0b23cf7" }
+  ]
+}
